@@ -20,9 +20,21 @@ const MONTHS = [
   {
     id: "2026-10",
     label: "October 2026",
+    photos: ["IMG_3620.JPG", "IMG_3621.JPG", "IMG_3622.JPG"],
+    letters: []
+  },
+  {
+    id: "2026-11",
+    label: "November 2026",
+    photos: ["IMG_3625.JPG", "IMG_3626.JPG", "IMG_3627.JPG", "IMG_3628.JPG", "IMG_3629.JPG", "IMG_3630.JPG","IMG_3631.JPG", "IMG_3632.JPG", "IMG_3633.JPG","IMG_3634.JPG", "IMG_3635.JPG", "IMG_3636.JPG"],
+    letters: []
+  },
+  {
+    id: "2026-12",
+    label: "December 2026",
     photos: [],
     letters: []
-  }
+  },
 
   // Add new months like this:
   // {
